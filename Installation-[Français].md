@@ -56,8 +56,7 @@ cp server/config/local.env.sample.js server/config/local.ens.js
 nano server/config/local.ens.js
 ```
 
-Le fichier est constitué de variables (par exemple `DOMAIN`) auxquelles sont attribuées des valeurs (par exemple `http://localhost:9000`). Il est *important* de respecter la structure du fichier (ne supprimez pas les guillemets doubles, simples, virgules et accolades). Dans la suite, on utilisera le vocabulaire suivant: 
-Donnez aux variables suivantes les valeurs données aux variables suivantes selon votre cas:
+Le fichier est constitué de variables (par exemple `DOMAIN`) auxquelles sont attribuées des valeurs (par exemple `http://localhost:9000`). Il est *important* de respecter la structure du fichier (ne supprimez pas les guillemets doubles, simples, virgules et accolades). Vous devez configurer le serveur en attribuant aux variables ci-dessous la valeur qui correspond à votre cas.
 
 | Variable | explication |
 |----------|-------------|
