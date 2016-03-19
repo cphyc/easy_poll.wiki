@@ -108,9 +108,23 @@ Voici un exemple de configuration pour Apache, à sauvegarder dans `/etc/apache2
     ProxyPassReverse / http://localhost:9000/
 
     #Logfiles
-    ErrorLog <PATH/TO/ERROR/LOGS/errors.log>
+    ErrorLog </chemin/vers/les/rapports/derreur.log>
 
 </VirtualHost>
 ```
 
 Il faut ensuite activer le site en lançant la commande `sudo a2ensite sondage` puis `sudo service apache2 reload`. Votre site est alors accessible à l'adresse `http://sondage.exemple.com` sur Internet!
+
+## Configuration pour nginx (Linux) : 
+Éditez le fichier: `/etc/nginx/sites-enabled/sondage` et remplissez-le comme suit:
+```nginx
+server {
+    listen 80;
+    server_name sondage.exemple.com;
+    access_log </chemin/vers/les/rapports/dacces.log>;
+    location / {
+        proxy_pass    http://localhost:9000/;
+    }
+}
+```
+Rechargez la configuration en lançant la commande `sudo nginx -s reload`.
