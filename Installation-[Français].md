@@ -61,6 +61,7 @@ Le fichier est constitué de variables (par exemple `DOMAIN`) auxquelles sont at
 | Variable | explication |
 |----------|-------------|
 | `DOMAIN` | le nom de domaine, par exemple `http://exemple.com`  |
+| `SESSION_SECRET` | une chaîne de caractère aléatoire (mesure de sécurité). Vous pouvez en générer un tout seul [ici](https://duckduckgo.com/?q=password+strong+20&ia=answer) |
 | `GOOGLE_ID` | si vous voulez vous connecter une utilisant votre compte google, mettez-ici l'id google |
 | `GOOGLE_SECRET` | si vous voulez vous connecter une utilisant votre compte google, mettez-ici la clé google |
 | `ROOTS` | Une liste d'utilisateurs administrateurs. Les mails sont optionnels, voir l'exemple ci-dessous   |
@@ -75,6 +76,8 @@ ROOTS: [
       password: 'motdepassedetata'
     }]
 ```
+
+**IMPORTANT** : vérifiez que les lignes 
 
 # Lancement
 Maitenant que tout est configuré, vous pouvez tester l'installation:
