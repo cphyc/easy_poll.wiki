@@ -52,7 +52,7 @@ npm install
 # Configurer les sondages
 Copiez le fichier server/config/local.env.sample.js vers server/config/local.env.js et éditez le:
 ```bash
-cp server/config/local.env.sample.js server/config/local.ens.js
+cp server/config/local.env.sample.js server/config/local.env.js
 nano server/config/local.ens.js
 ```
 
