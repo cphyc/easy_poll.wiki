@@ -10,6 +10,8 @@ Avant d'installer le programme, il est nécessaire d'installer :
 * node.js version 0.10 (voir https://nodejs.org/)
 * mongodb (voir https://www.mongodb.org/)
 * python 2 (voir https://python.org)
+* ruby (voir https://www.ruby-lang.org/fr)
+* SASS (une fois ruby installé, lancer dans un terminal `gem install sass`)
 * *Optionnel*, git (voir https://git-scm.com/)
 
 # Instructions pour Linux
