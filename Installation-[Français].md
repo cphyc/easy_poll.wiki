@@ -7,7 +7,7 @@
 
 # Dépendances
 Avant d'installer le programme, il est nécessaire d'installer : 
-* node.js version 0.10 (voir https://nodejs.org/)
+* node.js version 0.10 ou plus récent (voir https://nodejs.org/). 
 * mongodb (voir https://www.mongodb.org/)
 * python 2 (voir https://python.org)
 * ruby (voir https://www.ruby-lang.org/fr)
